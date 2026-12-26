@@ -1,8 +1,8 @@
 # Midnight Espresso, No Sugar
 
-[![License](https://img.shields.io/github/license/lrsx163/black-opium-dec26)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/lrsx163/black-opium-dec26)](https://github.com/lrsx163/black-opium-dec26/commits/main)
-[![Repo size](https://img.shields.io/github/repo-size/lrsx163/black-opium-dec26)](https://github.com/lrsx163/black-opium-dec26)
+[![make.fun · u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4)
+[![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/lrsx163/black-opium-dec26/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4)
+[![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/lrsx163/black-opium-dec26/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4)
 
 A short original DIY perfume recipe inspired by the publicly known notes of
 Black Opium — black coffee, vanilla, jasmine, orange blossom, pear, pink

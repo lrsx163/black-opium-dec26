@@ -1,5 +1,7 @@
 import os
 
+OUTPUT_PATH = "/output/entry.txt"
+
 TEXT = """Midnight Espresso, No Sugar — 20 g batch, inspired-by only
 Weigh (g): perfumer's alcohol 16.00; black coffee CO2 extract 1.40; vanilla absolute 0.90; patchouli oil 0.40; jasmine absolute 0.35; pear accord 0.30; orange blossom absolute 0.25; cedarwood oil 0.25; pink pepper oil 0.15. Total 20.00 g (20% concentrate).
 Coffee leads vanilla 14:9, so it stays dark and bitter, not cafe-sweet; florals and pear only lift, patchouli and cedar ground it.
@@ -10,12 +12,11 @@ Safety: check each material's supplier IFRA limit first. Patch-test 1 spray on t
 
 
 def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    path = "/output/entry.txt"
-    with open(path, "w", encoding="utf-8") as handle:
+    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as handle:
         handle.write(TEXT)
     try:
-        os.chmod(path, 0o644)
+        os.chmod(OUTPUT_PATH, 0o644)
     except OSError:
         pass
 
